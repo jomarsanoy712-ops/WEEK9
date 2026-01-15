@@ -1,0 +1,15 @@
+import math
+
+def get_resistance_of_material(resistivity, length, area):
+    resistance = resistivity * length / area
+    print("Resistance of material is: ", str(resistance))
+    return resistance
+
+def get_resistance_by_ohms_law(voltage, current):
+    resistance = voltage / current
+    print("Resistance is: ", str(resistance) + "ohms")
+    return resistance
+
+
+if __name__ == "__main__":
+    get_resistance_by_ohms_law(5000, 0.000125)
